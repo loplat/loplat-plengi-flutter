@@ -14,7 +14,7 @@ import FirebaseMessaging
         GeneratedPluginRegistrant.register(with: self)
         // ********** 중간 생략 ********** //
         
-        Plengi.initialize(clientID: "loplat", clientSecret: "YOUR_LOPLAT_CLIENT_SECRET")
+        Plengi.initialize(clientID: "loplatdemo", clientSecret: "YOUR_LOPLAT_CLIENT_SECRET")
         
         FirebaseApp.configure()
         Messaging.messaging().delegate = self

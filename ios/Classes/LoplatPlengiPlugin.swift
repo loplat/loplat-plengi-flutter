@@ -60,9 +60,11 @@ public class LoplatPlengiPlugin: NSObject, FlutterPlugin {
     case "getEngineStatus":
         result(Plengi.getEngineStatus().rawValue)
     case "manual_refreshPlace_foreground":
-        result(Plengi.manual_refreshPlace_foreground().rawValue)
+        // result(Plengi.manual_refreshPlace_foreground().rawValue)
+        print("TEST 빌드에서만 작동 가능")
     case "TEST_refreshPlace_foreground":
-        result(Plengi.manual_refreshPlace_foreground().rawValue)
+        // result(Plengi.manual_refreshPlace_foreground().rawValue)
+        print("TEST 빌드에서만 작동 가능")
     case "setEchoCode":
         guard let arg = call.arguments as? [String] else {
             result("fail")

@@ -7,12 +7,12 @@ Pod::Spec.new do |s|
    A Flutter plugin for getting commonly used locations on the filesystem.
                        DESC
   s.homepage         = 'https://developers.loplat.com/'
-  s.author           = { 'loplat' => 'pgj0320@loplat.com' }
+  s.author           = { 'loplat' => 'leesoohyeon@loplat.com' }
   s.source           = { :path => '.' }
   s.source_files = 'Classes/**/*'
   s.dependency 'Flutter'
-  s.dependency 'Plengi' , '1.5.15'
-  s.platform = :ios, '12.0'
+  s.dependency 'Plengi' , '1.5.23'
+  s.platform = :ios, '14.0'
 
   s.swift_version = '5.0'
 
