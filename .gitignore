@@ -27,6 +27,8 @@
 .dart_tool/
 .packages
 build/
+.build/
+.swiftpm/
 example/ios/Runner/GoogleService-Info.plist
 example/linux
 example/macos

@@ -2,12 +2,12 @@
 loplat plengi(Place Engine) SDK plugin project.
 
 ## Supported platforms
-* Flutter Android(plengi v2.1.2.8.2)
-* Flutter iOS(MiniPlengi v1.5.15)
+* Flutter Android(plengi v2.1.3.1)
+* Flutter iOS(MiniPlengi v1.5.23)
 
 |             | Android | iOS   |
 |-------------|---------|-------|
-| **Support** | SDK 21+ | 12.0+ |
+| **Support** | SDK 21+ | 14.0+ |
 
 ## Usage
 plugin을 사용하기 위해서 pubspec.yaml에 'loplat_plengi' 종속성을 추가해주세요. [dependency in your pubspec.yaml file](https://flutter.dev/docs/development/platform-integration/platform-channels).
@@ -31,10 +31,11 @@ dependencies:
 > [iOS Firebase 시작하기](https://firebase.google.com/docs/ios/setup?hl=ko&_gl=1*l96iyk*_up*MQ..*_ga*MzE4NzIzMDM1LjE3NTg2NzU5OTc.*_ga_CW55HF8NVT*czE3NTg2NzU5OTckbzEkZzAkdDE3NTg2NzU5OTckajYwJGwwJGgw#register-app)
 
 
-### Android
-자세한 내용은 [로플랫 개발자 사이트](https://developers.loplat.com/android/)에 설명되어 있습니다.
+### 개발자 가이드
 
-iOS 개발자는 [iOS 가이드](#ios)를 확인 부탁드립니다.
+안드로이드 개발자는 [안드로이드 가이드](https://developers.loplat.com/docs/android)를 확인해주세요.
+
+iOS 개발자는 [iOS 가이드](https://developers.loplat.com/docs/ios)를 확인해주세요.
 
 #### **loplat SDK 종속성 추가**
 안드로이드 디렉토리 최상위 build.gradle에 아래의 코드를 추가하세요.
@@ -54,7 +55,7 @@ allprojects {
 plugin이 정상적으로 동작하기 위해서 반드시 아래 지정된 버전만을 사용해야 합니다.
 
 ```groovy
-implementation 'com.loplat:placeengine:2.1.2.8.1'
+implementation 'com.loplat:placeengine:2.1.3.1'
 ```
 <br>
 

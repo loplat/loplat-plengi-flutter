@@ -1,5 +1,4 @@
 {
-  "originHash" : "c63c63846d9c539229e96de38d6af51417e28c0ee9a0bc48bd0f0f19d923c329",
   "pins" : [
     {
       "identity" : "abseil-cpp-binary",
@@ -92,6 +91,15 @@
       }
     },
     {
+      "identity" : "loplat-ios-spm-message",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/loplat/loplat-ios-spm-message.git",
+      "state" : {
+        "revision" : "6fe462d87c8cf002bde8aeec669366172a4203fd",
+        "version" : "1.5.23"
+      }
+    },
+    {
       "identity" : "nanopb",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/firebase/nanopb.git",
@@ -119,5 +127,5 @@
       }
     }
   ],
-  "version" : 3
+  "version" : 2
 }

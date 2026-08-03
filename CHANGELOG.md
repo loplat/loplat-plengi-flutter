@@ -1,3 +1,10 @@
+## 1.2.17
+
+* Update loplat android plengi v2.1.3.1
+* Update loplat iOS Plengi v1.5.23
+* Raise the minimum iOS deployment target to 14.0
+* Add Swift Package Manager support for Flutter 3.44+
+
 ## 1.2.16
 * iOS Plengi v1.5.15
 

@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
   s.homepage         = 'https://developers.loplat.com/'
   s.author           = { 'loplat' => 'leesoohyeon@loplat.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'loplat_plengi/Sources/loplat_plengi/**/*.swift'
   s.dependency 'Flutter'
   s.dependency 'Plengi' , '1.5.23'
   s.platform = :ios, '14.0'
