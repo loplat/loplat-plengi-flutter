@@ -92,6 +92,9 @@ String getLocationInfo(String log) {
   return locationInfo;
 }
 
+const _exampleClientId = 'YOUR_LOPLAT_CLIENT_ID';
+const _exampleClientSecret = 'YOUR_LOPLAT_CLIENT_SECRET';
+
 Future<void> main() async {
   runApp(const MyApp());
 }
@@ -178,14 +181,14 @@ class _MyAppState extends State<MyApp> {
     String engineStatusStr = "NOT_INITIALIZED";
     if (engineStatus == -1) {
       engineStatusStr = "NOT_INITIALIZED";
-      var status = await LoplatPlengiPlugin.start("loplat", "YOUR_LOPLAT_CLIENT_SECRET");
+      var status = await LoplatPlengiPlugin.start(_exampleClientId, _exampleClientSecret);
       if (status == 0) {
         engineStatusStr = "STARTED";
       }
     } else if (engineStatus == 0) {
       engineStatusStr = "STOPPED";
       if (Platform.isIOS) {
-        var status = await LoplatPlengiPlugin.start("loplat", "YOUR_LOPLAT_CLIENT_SECRET");
+        var status = await LoplatPlengiPlugin.start(_exampleClientId, _exampleClientSecret);
         if (status == 0) {
           engineStatusStr = "STARTED";
         }
@@ -337,7 +340,7 @@ class _MyAppState extends State<MyApp> {
                       padding: const EdgeInsets.all(8.0),
                       child: ElevatedButton(
                         onPressed: () async {
-                          await startEngine("loplat", "YOUR_LOPLAT_CLIENT_SECRET");
+                          await startEngine(_exampleClientId, _exampleClientSecret);
                         },
                         child: const Text('Start'),
                       ),

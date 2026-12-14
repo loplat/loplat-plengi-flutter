@@ -1,0 +1,50 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+# Libraries should not include pubspec.lock, per https://dart.dev/guides/libraries/private-files#pubspeclock.
+/pubspec.lock
+**/doc/api/
+.dart_tool/
+.packages
+build/
+.build/
+.swiftpm/
+example/ios/Runner/GoogleService-Info.plist
+example/linux
+example/macos
+
+# Local Firebase settings, diagnostics and signing material.
+google-services*.json
+GoogleService-Info*.plist
+firebase.json
+*-log.txt
+*.log.*
+*service-account*.json
+key.properties
+*.keystore
+*.jks
+*.p12
+*.p8
+*.pem
+*.mobileprovision
+/example/pubspec_.lock

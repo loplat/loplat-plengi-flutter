@@ -14,7 +14,7 @@ import FirebaseMessaging
         GeneratedPluginRegistrant.register(with: self)
         // ********** 중간 생략 ********** //
         
-        Plengi.initialize(clientID: "loplatdemo", clientSecret: "YOUR_LOPLAT_CLIENT_SECRET")
+        Plengi.initialize(clientID: "YOUR_LOPLAT_CLIENT_ID", clientSecret: "YOUR_LOPLAT_CLIENT_SECRET")
         
         FirebaseApp.configure()
         Messaging.messaging().delegate = self
@@ -49,7 +49,6 @@ import FirebaseMessaging
     }
     
     func messaging(_ messaging: Messaging, didReceiveRegistrationToken fcmToken: String?) {
-        print(fcmToken)
         Plengi.registerFcm(fcmToken: fcmToken)
         Messaging.messaging().subscribe(toTopic: "loplat_test_77") { error in
           print("Subscribed to weather topic")

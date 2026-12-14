@@ -2,7 +2,7 @@
 loplat plengi(Place Engine) SDK plugin project.
 
 ## Supported platforms
-* Flutter Android(plengi v2.1.3.1)
+* Flutter Android(plengi v2.1.3.2)
 * Flutter iOS(MiniPlengi v1.5.23)
 
 |             | Android | iOS   |
@@ -23,7 +23,12 @@ dependencies:
 아래는 plugin API를 사용하는 에시입니다.
 
 >💡주의 사항
-> example 앱 내부에 있는 google-servies.json, GoogleService-Info.plist 는 형태만 갖춘 임시 파일입니다. 자사 파이어베이스의 구성 파일을 사용해주세요.
+> FCM을 테스트하려면 Firebase에서 예제 앱용 구성 파일을 내려받아 아래 경로에 추가해주세요.
+>
+> - Android는 `example/android/app/google-services.json`을 사용합니다.
+> - iOS는 `example/ios/Runner/GoogleService-Info.plist`를 사용합니다.
+>
+> SDK 초기화에 사용하는 `YOUR_LOPLAT_CLIENT_ID`와 `YOUR_LOPLAT_CLIENT_SECRET`은 로컬 테스트 환경에 맞게 설정해주세요.
 > 파이어베이스 프로젝트 만드는 방법은 아래 링크를 참고해주세요.
 > 
 >
@@ -55,7 +60,7 @@ allprojects {
 plugin이 정상적으로 동작하기 위해서 반드시 아래 지정된 버전만을 사용해야 합니다.
 
 ```groovy
-implementation 'com.loplat:placeengine:2.1.3.1'
+implementation 'com.loplat:placeengine:2.1.3.2'
 ```
 <br>
 

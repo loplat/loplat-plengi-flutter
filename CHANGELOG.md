@@ -1,3 +1,7 @@
+## 1.2.18
+
+* Update loplat android plengi v2.1.3.2
+
 ## 1.2.17
 
 * Update loplat android plengi v2.1.3.1
